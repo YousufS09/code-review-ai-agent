@@ -7,3 +7,5 @@ process.env.GITHUB_PRIVATE_KEY =
 process.env.GITHUB_WEBHOOK_SECRET = process.env.GITHUB_WEBHOOK_SECRET || "test-webhook-secret";
 process.env.GROQ_API_KEY = process.env.GROQ_API_KEY || "test-groq-api-key";
 process.env.GROQ_MODEL = process.env.GROQ_MODEL || "openai/gpt-oss-120b";
+// Set explicitly so a developer's local .env (loaded by Prisma on import) cannot restrict test webhook owners.
+process.env.ALLOWED_GITHUB_OWNERS = "";
